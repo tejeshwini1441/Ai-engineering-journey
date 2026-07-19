@@ -2,6 +2,7 @@
 <project version="4">
   <component name="CompilerConfiguration">
     <annotationProcessing>
+<<<<<<< HEAD
       <profile default="true" name="Default" enabled="true" />
       <profile name="Annotation profile for SematicSimilarity" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
@@ -11,12 +12,23 @@
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar" />
         </processorPath>
         <module name="SematicSimilarity" />
+=======
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="demo" />
+>>>>>>> ea566807d530db7725f75586bb5543f4f2c23e36
       </profile>
     </annotationProcessing>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+<<<<<<< HEAD
       <module name="SematicSimilarity" options="-parameters" />
+=======
+      <module name="demo" options="-parameters" />
+>>>>>>> ea566807d530db7725f75586bb5543f4f2c23e36
     </option>
   </component>
 </project>

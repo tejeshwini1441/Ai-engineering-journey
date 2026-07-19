@@ -4,7 +4,11 @@
   <component name="MavenProjectsManager">
     <option name="originalFiles">
       <list>
+<<<<<<< HEAD
         <option value="$PROJECT_DIR$/SematicSimilarity/pom.xml" />
+=======
+        <option value="$PROJECT_DIR$/demo/pom.xml" />
+>>>>>>> ea566807d530db7725f75586bb5543f4f2c23e36
       </list>
     </option>
   </component>

@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/SematicSimilarity.iml" filepath="$PROJECT_DIR$/.idea/SematicSimilarity.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/smart_ai_bot.iml" filepath="$PROJECT_DIR$/.idea/smart_ai_bot.iml" />
+>>>>>>> ea566807d530db7725f75586bb5543f4f2c23e36
     </modules>
   </component>
 </project>
